@@ -1,4 +1,4 @@
-# Sliding-Window Signatures for Time Series: Application to Electricity Demand Forecasting
+# Sliding-Window Signatures for Time Series: Application to Electricity Demand Forecasting ✍️
 
 Code to reproduce the results of the paper "Sliding-Window Signatures for Time Series: Application to Electricity Demand Forecasting", Nina Drobac, Margaux Brégère, Joseph de Vilmarest, Olivier Wintenberger. 
 
